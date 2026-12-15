@@ -7217,6 +7217,12 @@
    "status": 200,
    "latency_ms": 56,
    "checked_at": "2026-12-14T14:46:22+00:00"
+  },
+  {
+   "ok": false,
+   "status": 403,
+   "latency_ms": 48,
+   "checked_at": "2026-12-15T11:55:42+00:00"
   }
  ],
  "AI Platform Starter (repo)": [
@@ -14437,6 +14443,12 @@
    "status": 200,
    "latency_ms": 724,
    "checked_at": "2026-12-14T14:46:22+00:00"
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "latency_ms": 4222,
+   "checked_at": "2026-12-15T11:55:47+00:00"
   }
  ],
  "Portfolio site": [
@@ -21657,6 +21669,12 @@
    "status": 200,
    "latency_ms": 149,
    "checked_at": "2026-12-14T14:46:22+00:00"
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "latency_ms": 158,
+   "checked_at": "2026-12-15T11:55:42+00:00"
   }
  ]
 }
